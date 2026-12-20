@@ -2,4 +2,5 @@
   <Project Path="Glossaire.BLL/Glossaire.BLL.csproj" />
   <Project Path="Glossaire.DAL/Glossaire.DAL.csproj" />
   <Project Path="Glossaire.UI/Glossaire.UI.csproj" />
+  <Project Path="Services/Services.csproj" />
 </Solution>

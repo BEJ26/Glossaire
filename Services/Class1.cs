@@ -1,4 +1,4 @@
-﻿namespace Glossaire.BLL
+﻿namespace Services
 {
     public class Class1
     {
