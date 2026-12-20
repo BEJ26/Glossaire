@@ -33,7 +33,7 @@
             Label_DefinitionFr = new Label();
             Label_DefinitionEn = new Label();
             Label_Categorie = new Label();
-            DefinitionFr_tx = new TextBox();
+            DefinitionFr_txt = new TextBox();
             DefinitionEn_txt = new TextBox();
             Anglais_txt = new TextBox();
             Francais_txt = new TextBox();
@@ -87,14 +87,14 @@
             Label_Categorie.TabIndex = 4;
             Label_Categorie.Text = "Categorie :";
             // 
-            // DefinitionFr_tx
+            // DefinitionFr_txt
             // 
-            DefinitionFr_tx.Location = new Point(174, 101);
-            DefinitionFr_tx.Multiline = true;
-            DefinitionFr_tx.Name = "DefinitionFr_tx";
-            DefinitionFr_tx.ScrollBars = ScrollBars.Vertical;
-            DefinitionFr_tx.Size = new Size(400, 80);
-            DefinitionFr_tx.TabIndex = 5;
+            DefinitionFr_txt.Location = new Point(174, 101);
+            DefinitionFr_txt.Multiline = true;
+            DefinitionFr_txt.Name = "DefinitionFr_txt";
+            DefinitionFr_txt.ScrollBars = ScrollBars.Vertical;
+            DefinitionFr_txt.Size = new Size(400, 80);
+            DefinitionFr_txt.TabIndex = 5;
             // 
             // DefinitionEn_txt
             // 
@@ -136,6 +136,7 @@
             btnEnregistrer.TabIndex = 11;
             btnEnregistrer.Text = "Enregistrer";
             btnEnregistrer.UseVisualStyleBackColor = true;
+            btnEnregistrer.Click += btnEnregistrer_Click;
             // 
             // btnAnnuler
             // 
@@ -146,6 +147,7 @@
             btnAnnuler.TabIndex = 12;
             btnAnnuler.Text = "Annuler";
             btnAnnuler.UseVisualStyleBackColor = true;
+            btnAnnuler.Click += btnAnnuler_Click;
             // 
             // FrmTerme
             // 
@@ -158,7 +160,7 @@
             Controls.Add(Francais_txt);
             Controls.Add(Anglais_txt);
             Controls.Add(DefinitionEn_txt);
-            Controls.Add(DefinitionFr_tx);
+            Controls.Add(DefinitionFr_txt);
             Controls.Add(Label_Categorie);
             Controls.Add(Label_DefinitionEn);
             Controls.Add(Label_DefinitionFr);
@@ -180,7 +182,7 @@
         private Label Label_DefinitionFr;
         private Label Label_DefinitionEn;
         private Label Label_Categorie;
-        private TextBox DefinitionFr_tx;
+        private TextBox DefinitionFr_txt;
         private TextBox DefinitionEn_txt;
         private TextBox Anglais_txt;
         private TextBox Francais_txt;

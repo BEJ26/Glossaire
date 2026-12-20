@@ -48,6 +48,7 @@
             btnAssistant.TabIndex = 0;
             btnAssistant.Text = "Assistant AI";
             btnAssistant.UseVisualStyleBackColor = true;
+            btnAssistant.Click += btnAssistant_Click;
             // 
             // btnSupprimer
             // 
@@ -58,6 +59,7 @@
             btnSupprimer.TabIndex = 1;
             btnSupprimer.Text = "Supprimer";
             btnSupprimer.UseVisualStyleBackColor = true;
+            btnSupprimer.Click += btnSupprimer_Click;
             // 
             // btnModifier
             // 
@@ -68,6 +70,7 @@
             btnModifier.TabIndex = 2;
             btnModifier.Text = "Modifier";
             btnModifier.UseVisualStyleBackColor = true;
+            btnModifier.Click += btnModifier_Click;
             // 
             // btnAjouter
             // 
@@ -78,6 +81,7 @@
             btnAjouter.TabIndex = 3;
             btnAjouter.Text = "Ajouter";
             btnAjouter.UseVisualStyleBackColor = true;
+            btnAjouter.Click += btnAjouter_Click;
             // 
             // Termes_dataGridView
             // 
