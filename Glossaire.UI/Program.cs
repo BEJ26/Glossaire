@@ -24,6 +24,7 @@ namespace Glossaire.UI
 
             builder.Services.AddScoped<ITermeRepository, TermeRepository>();
             builder.Services.AddScoped<ICategorieRepository, CategorieRepository>();
+            builder.Services.AddScoped<ImportExportService>();
 
             builder.Services.AddScoped<GlossaireService>();
             builder.Services.AddSingleton<IAssistantService, AssistantSimule>();
@@ -31,6 +32,7 @@ namespace Glossaire.UI
             builder.Services.AddTransient<FrmMain>();
             builder.Services.AddTransient<FrmTerme>();
             builder.Services.AddTransient<FrmAssistant>();
+            builder.Services.AddTransient<FrmCategorie>();
 
             using var host = builder.Build();
             using var scope = host.Services.CreateScope();
