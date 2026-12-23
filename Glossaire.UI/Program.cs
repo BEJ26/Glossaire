@@ -17,7 +17,6 @@ namespace Glossaire.UI
             ApplicationConfiguration.Initialize();
 
             var builder = Host.CreateApplicationBuilder();
-
             string connectionString = builder.Configuration.GetConnectionString("Default")!;
 
             builder.Services.AddDbContext<GlossaireDbContext>(options => options.UseSqlServer(connectionString));
